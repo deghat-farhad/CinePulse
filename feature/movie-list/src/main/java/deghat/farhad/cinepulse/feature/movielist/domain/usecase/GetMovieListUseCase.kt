@@ -22,7 +22,6 @@ class GetMovieListUseCase @Inject constructor(
                 movie.genres.any { genre -> genre.id == query.genreId }
             }
         }
-
         val sortedMovies = when (query.sortField) {
             MovieListSortField.POPULARITY -> filteredMovies.sortedBy { movie -> movie.popularity }
             MovieListSortField.TITLE -> filteredMovies.sortedBy { movie -> movie.title.lowercase() }

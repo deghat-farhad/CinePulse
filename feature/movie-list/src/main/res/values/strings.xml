@@ -1,0 +1,25 @@
+<resources>
+    <string name="movie_list_title">Weekly Trending Movies</string>
+    <string name="movie_list_filter_sort">Filter &amp; Sort</string>
+    <string name="movie_list_loading">Loading weekly trending movies</string>
+    <string name="movie_list_error_title">Could not load movies</string>
+    <string name="movie_list_error_fallback">Failed to load movies.</string>
+    <string name="movie_list_retry">Retry</string>
+    <string name="movie_list_popularity_score">Popularity %1$s</string>
+    <string name="movie_list_release_date">Release date %1$s</string>
+    <string name="movie_list_release_date_unknown">Unknown</string>
+    <string name="movie_list_genres_unknown">Unknown genre</string>
+    <string name="movie_list_genre_separator">, </string>
+    <string name="movie_list_poster_content_description">%1$s poster</string>
+    <string name="movie_list_controls_title">Filter &amp; Sort</string>
+    <string name="movie_list_genre_label">Genre</string>
+    <string name="movie_list_all_genres">All genres</string>
+    <string name="movie_list_sort_by_label">Sort by</string>
+    <string name="movie_list_sort_popularity">Popularity</string>
+    <string name="movie_list_sort_title">Title</string>
+    <string name="movie_list_sort_release_date">Release date</string>
+    <string name="movie_list_order_label">Order</string>
+    <string name="movie_list_order_ascending">Ascending</string>
+    <string name="movie_list_order_descending">Descending</string>
+    <string name="movie_list_summary">%1$d movies • %2$s • %3$s • %4$s</string>
+</resources>
