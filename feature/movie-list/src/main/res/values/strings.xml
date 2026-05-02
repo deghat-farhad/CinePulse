@@ -4,6 +4,11 @@
     <string name="movie_list_loading">Loading weekly trending movies</string>
     <string name="movie_list_error_title">Could not load movies</string>
     <string name="movie_list_error_fallback">Failed to load movies.</string>
+    <string name="movie_list_empty_title">No movies available</string>
+    <string name="movie_list_empty_message">There are no trending movies to show right now. Try again in a moment.</string>
+    <string name="movie_list_filtered_empty_title">No movies match this genre</string>
+    <string name="movie_list_filtered_empty_message">No movies in the current top 100 match %1$s. Try another genre or clear the filter.</string>
+    <string name="movie_list_clear_filter">Clear filter</string>
     <string name="movie_list_retry">Retry</string>
     <string name="movie_list_popularity_score">Popularity %1$s</string>
     <string name="movie_list_release_date">Release date %1$s</string>
