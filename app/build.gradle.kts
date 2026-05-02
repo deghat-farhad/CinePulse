@@ -47,6 +47,7 @@ hilt {
 
 dependencies {
     implementation(project(":core:designsystem"))
+    implementation(project(":core:network"))
     implementation(project(":feature:movie-list"))
     implementation(project(":feature:movie-detail"))
 
