@@ -4,7 +4,7 @@ data class TrendingMovie(
     val id: Long,
     val title: String,
     val posterPath: String?,
-    val genreIds: List<Int>,
+    val genres: List<MovieGenre>,
     val popularity: Double,
     val releaseDate: String?
 )

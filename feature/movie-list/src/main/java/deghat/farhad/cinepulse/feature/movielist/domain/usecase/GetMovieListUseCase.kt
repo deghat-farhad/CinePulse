@@ -5,8 +5,9 @@ import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListSortField
 import deghat.farhad.cinepulse.feature.movielist.domain.model.SortDirection
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie
 import deghat.farhad.cinepulse.feature.movielist.domain.repository.MovieListRepository
+import javax.inject.Inject
 
-class GetMovieListUseCase(
+class GetMovieListUseCase @Inject constructor(
     private val movieListRepository: MovieListRepository
 ) {
     suspend operator fun invoke(
@@ -18,7 +19,7 @@ class GetMovieListUseCase(
             movies
         } else {
             movies.filter { movie ->
-                query.genreId in movie.genreIds
+                movie.genres.any { genre -> genre.id == query.genreId }
             }
         }
 
