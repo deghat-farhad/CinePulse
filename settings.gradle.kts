@@ -24,4 +24,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "CinePulse"
 include(":app")
+include(":core:designsystem")
+include(":feature:movie-list")
+include(":feature:movie-detail")
  
