@@ -1,9 +1,10 @@
 package deghat.farhad.cinepulse.feature.movielist.data.repository
 
-import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieGenresApi
-import deghat.farhad.cinepulse.feature.movielist.data.mapper.toDomain
-import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieListApi
 import deghat.farhad.cinepulse.core.model.MovieGenre
+import deghat.farhad.cinepulse.core.network.mapper.toDomain
+import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieGenresApi
+import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieListApi
+import deghat.farhad.cinepulse.feature.movielist.data.mapper.toDomain
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie
 import deghat.farhad.cinepulse.feature.movielist.domain.repository.MovieListRepository
 import javax.inject.Inject

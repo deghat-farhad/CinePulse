@@ -1,4 +1,4 @@
-package deghat.farhad.cinepulse.feature.movielist.data.remote.dto
+package deghat.farhad.cinepulse.core.network.remote.dto
 
 import kotlinx.serialization.Serializable
 

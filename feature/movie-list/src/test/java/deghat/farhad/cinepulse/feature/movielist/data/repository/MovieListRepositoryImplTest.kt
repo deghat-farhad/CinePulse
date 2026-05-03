@@ -2,10 +2,10 @@ package deghat.farhad.cinepulse.feature.movielist.data.repository
 
 import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieGenresApi
 import deghat.farhad.cinepulse.feature.movielist.data.remote.TmdbMovieListApi
-import deghat.farhad.cinepulse.feature.movielist.data.remote.dto.MovieGenreDto
 import deghat.farhad.cinepulse.feature.movielist.data.remote.dto.MovieGenresResponseDto
 import deghat.farhad.cinepulse.feature.movielist.data.remote.dto.TrendingMovieDto
 import deghat.farhad.cinepulse.feature.movielist.data.remote.dto.TrendingMoviesPageDto
+import deghat.farhad.cinepulse.core.network.remote.dto.MovieGenreDto
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Test

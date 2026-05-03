@@ -43,6 +43,7 @@ android {
 }
 
 dependencies {
+    implementation(project(":core:model"))
     implementation(libs.hilt.android)
     implementation(libs.okhttp)
     implementation(libs.okhttp.logging)
