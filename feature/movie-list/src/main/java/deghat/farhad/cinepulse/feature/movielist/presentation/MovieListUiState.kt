@@ -1,7 +1,7 @@
 package deghat.farhad.cinepulse.feature.movielist.presentation
 
+import deghat.farhad.cinepulse.core.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListQuery
-import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie
 
 data class MovieListUiState(

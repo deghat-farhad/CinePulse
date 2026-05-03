@@ -1,4 +1,4 @@
-package deghat.farhad.cinepulse.feature.movielist.domain.model
+package deghat.farhad.cinepulse.core.model
 
 data class MovieGenre(
     val id: Int,

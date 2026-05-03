@@ -1,6 +1,6 @@
 package deghat.farhad.cinepulse.feature.movielist.domain.repository
 
-import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieGenre
+import deghat.farhad.cinepulse.core.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie
 
 interface MovieListRepository {

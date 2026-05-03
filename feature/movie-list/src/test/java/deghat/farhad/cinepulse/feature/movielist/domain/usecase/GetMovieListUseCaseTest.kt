@@ -1,7 +1,7 @@
 package deghat.farhad.cinepulse.feature.movielist.domain.usecase
 
 import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListQuery
-import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieGenre
+import deghat.farhad.cinepulse.core.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListSortField
 import deghat.farhad.cinepulse.feature.movielist.domain.model.SortDirection
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie

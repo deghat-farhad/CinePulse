@@ -6,7 +6,7 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieGenre
+import deghat.farhad.cinepulse.core.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListQuery
 import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieListSortField
 import deghat.farhad.cinepulse.feature.movielist.domain.model.SortDirection

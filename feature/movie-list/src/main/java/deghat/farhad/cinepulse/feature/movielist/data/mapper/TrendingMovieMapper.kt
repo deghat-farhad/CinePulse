@@ -1,7 +1,7 @@
 package deghat.farhad.cinepulse.feature.movielist.data.mapper
 
+import deghat.farhad.cinepulse.core.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.data.remote.dto.TrendingMovieDto
-import deghat.farhad.cinepulse.feature.movielist.domain.model.MovieGenre
 import deghat.farhad.cinepulse.feature.movielist.domain.model.TrendingMovie
 
 fun TrendingMovieDto.toDomain(
