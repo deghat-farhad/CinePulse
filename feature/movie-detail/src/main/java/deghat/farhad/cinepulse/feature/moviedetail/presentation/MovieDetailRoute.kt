@@ -9,10 +9,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 
 @Composable
 fun MovieDetailRoute(
-    movieId: Long,
+    viewModel: MovieDetailViewModel = hiltViewModel(),
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -24,10 +25,6 @@ fun MovieDetailRoute(
         Text(
             text = "Movie Detail Feature",
             style = MaterialTheme.typography.headlineMedium
-        )
-        Text(
-            text = "Selected movie id: $movieId",
-            style = MaterialTheme.typography.bodyLarge
         )
     }
 }
